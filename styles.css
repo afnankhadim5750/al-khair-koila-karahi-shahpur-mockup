@@ -45,7 +45,7 @@ h3{font-size:1.25rem;font-weight:800;line-height:1.25}
 .hero{border-bottom:3px solid var(--ink)}
 .hero-grid{display:grid;grid-template-columns:1fr 150px;max-width:1440px;margin:0 auto}
 .hero-type{padding:clamp(2.5rem,6vw,5rem) clamp(1rem,4vw,3rem) clamp(2rem,4vw,3.5rem)}
-.hero-type h1{font-size:clamp(4rem,11vw,10.5rem)}
+.hero-type h1{font-size:clamp(4rem,9vw,8.4rem)}
 .hero-type h1 em{font-style:normal;color:var(--olive)}
 .hero-lede{max-width:560px;font-size:1.15rem;margin:1.6rem 0 2rem}
 .hero-actions{display:flex;flex-wrap:wrap;gap:1rem;margin-bottom:2.6rem}
